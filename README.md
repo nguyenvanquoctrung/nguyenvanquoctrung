@@ -19,7 +19,12 @@
 ## 02 / Public Project Radar
 
 <!-- RADAR:START -->
-[Browse public repositories](https://github.com/nguyenvanquoctrung?tab=repositories). The radar will populate after the first successful refresh.
+| Public repository | Last updated (UTC) |
+| :--- | :--- |
+| [snappick](https://github.com/nguyenvanquoctrung/snappick) | 2026-11-10 |
+| [visual-chip3d-cdn](https://github.com/nguyenvanquoctrung/visual-chip3d-cdn) | 2026-10-16 |
+| [Build-Wrt](https://github.com/nguyenvanquoctrung/Build-Wrt) | 2024-01-07 |
+| [Adblock](https://github.com/nguyenvanquoctrung/Adblock) | 2023-12-03 |
 <!-- RADAR:END -->
 
 ## 03 / Technology Stack
