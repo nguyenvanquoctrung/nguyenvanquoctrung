@@ -8,6 +8,12 @@
 - Blog: https://jeremienguyen.blogspot.com
 - ORCID: https://orcid.org/0009-0000-3107-1117
 
+## Selected public work
+- https://github.com/nguyenvanquoctrung/visual-chip3d-cdn — chip visualization assets
+- https://github.com/nguyenvanquoctrung/Build-Wrt — OpenWrt configuration using an upstream build template
+- https://github.com/nguyenvanquoctrung/Adblock — domain-list references
+- https://github.com/nguyenvanquoctrung/UptimeFlare — upstream-based monitoring and status page
+
 ## Topics
 Scientific education, semiconductor visualization, embedded systems, digital imaging, AI-assisted software engineering.
 
