@@ -1,0 +1,89 @@
+name: Refresh public profile
+
+'on':
+  workflow_dispatch:
+  schedule:
+    - cron: '17 2 * * 1'
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/refresh-profile.yml'
+      - 'scripts/refresh_radar.py'
+      - 'tests/test_radar.py'
+
+permissions: {}
+
+concurrency:
+  group: public-profile-refresh
+  cancel-in-progress: false
+
+jobs:
+  contribution:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    steps:
+      - name: Generate contribution animation (read-only token)
+        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3
+        with:
+          github_user_name: nguyenvanquoctrung
+          outputs: |
+            dist/snake-light.svg?palette=github-light&color_snake=#0891b2
+            dist/snake-dark.svg?palette=github-dark&color_snake=#58c5e2
+      - name: Save generated images
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: contribution-svg
+          path: dist/snake-*.svg
+          if-no-files-found: error
+          retention-days: 1
+
+  publish:
+    needs: contribution
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          ref: main
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
+        with:
+          name: contribution-svg
+          path: generated
+      - name: Validate content and update public radar
+        run: |
+          python3 -m unittest discover -s tests -v
+          python3 scripts/refresh_radar.py
+          python3 - <<'PY'
+          from pathlib import Path
+          import xml.etree.ElementTree as ET
+          for name in ('snake-light.svg', 'snake-dark.svg'):
+              path = Path('generated') / name
+              if not 0 < path.stat().st_size < 5_000_000:
+                  raise ValueError('Unexpected SVG size')
+              root = ET.parse(path).getroot()
+              if root.tag != '{http://www.w3.org/2000/svg}svg':
+                  raise ValueError('Not an SVG')
+              for node in root.iter():
+                  if node.tag.rsplit('}', 1)[-1].lower() in ('script', 'foreignobject'):
+                      raise ValueError('Unexpected active SVG element')
+                  if any(key.rsplit('}', 1)[-1].lower().startswith('on') for key in node.attrib):
+                      raise ValueError('Unexpected SVG event handler')
+              (Path('assets') / name).write_bytes(path.read_bytes())
+          PY
+      - name: Commit changed public assets only
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md assets/snake-dark.svg assets/snake-light.svg
+          if git diff --cached --quiet; then
+            echo "No profile changes"
+          else
+            git commit -m "chore(profile): refresh public activity"
+            git push origin HEAD:main
+          fi

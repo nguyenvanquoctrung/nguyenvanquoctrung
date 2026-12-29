@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 280" role="img" aria-labelledby="title desc">
+<title id="title">Jeremie Nguyen — Research and Engineering</title><desc id="desc">Dark navy technical dashboard banner with a circuit grid and lens-inspired geometry.</desc>
+<defs>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#34536a" stroke-width="0.6" opacity=".45"/></pattern>
+  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#111e2d"/><stop offset="1" stop-color="#08101b"/></linearGradient>
+  <linearGradient id="accent"><stop stop-color="#58c5e2"/><stop offset="1" stop-color="#e6b16a"/></linearGradient>
+</defs>
+<rect x="1" y="1" width="998" height="278" rx="15" fill="url(#bg)" stroke="#395065" stroke-width="2"/>
+<rect x="2" y="2" width="996" height="276" rx="14" fill="url(#grid)" opacity=".5"/>
+<path d="M28 65H970M28 234H970" fill="none" stroke="#30465b" stroke-width="1"/>
+<circle cx="39" cy="33" r="4" fill="#58c5e2"/><circle cx="53" cy="33" r="4" fill="#e6b16a"/><circle cx="67" cy="33" r="4" fill="#526779"/>
+<g font-family="monospace" font-size="12" letter-spacing="2" fill="#adc3d2">
+  <text x="87" y="38">JEREMIE / PERSONAL WORKSPACE</text>
+  <text x="969" y="38" text-anchor="end">R&amp;D / 01</text>
+</g>
+<g fill="none" stroke="#5b98af" stroke-width="1.4" opacity=".72">
+  <circle cx="802" cy="144" r="76"/><circle cx="802" cy="144" r="58"/><circle cx="802" cy="144" r="37"/>
+  <path d="M802 68V220M726 144H878M748 90L856 198M856 90L748 198"/>
+  <path d="M802 107L834 125L834 163L802 181L770 163L770 125Z" stroke="#e6b16a" stroke-width="2"/>
+  <path d="M726 144H692L675 127H650M878 144H915L935 124H970M802 220V234M802 68V65" stroke="#58c5e2"/>
+  <circle cx="650" cy="127" r="3" fill="#58c5e2"/><circle cx="970" cy="124" r="3" fill="#58c5e2"/>
+</g>
+<rect x="39" y="93" width="56" height="4" rx="2" fill="url(#accent)"/>
+<text x="39" y="142" font-family="Arial,sans-serif" font-size="50" font-weight="700" fill="#f1f5f9" letter-spacing="1">JEREMIE NGUYEN</text>
+<text x="41" y="179" font-family="monospace" font-size="20" fill="#77c9de" letter-spacing="1">RESEARCH &amp; ENGINEERING</text>
+<text x="41" y="205" font-family="Arial,sans-serif" font-size="17" fill="#b8cbd8">Science · Technology · Photography</text>
+<g fill="#adc3d2" font-family="monospace" font-size="12">
+  <text x="40" y="259">OFFLINE-FIRST / REPRODUCIBLE / MAINTAINABLE</text>
+  <text x="970" y="259" text-anchor="end" fill="#e6b16a">DESIGN WITH PURPOSE</text>
+</g>
+</svg>
