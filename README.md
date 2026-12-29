@@ -1,16 +1,33 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**nguyenvanquoctrung/nguyenvanquoctrung** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# JEREMIE NGUYEN
+### Just an Ordinary Man
 
-Here are some ideas to get you started:
+Science · Technology · Photography
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[![Blog](https://img.shields.io/badge/Blog-Jeremie-orange?style=flat-square)](https://jeremienguyen.blogspot.com)
+[![ORCID](https://img.shields.io/badge/ORCID-Research-A6CE39?style=flat-square)](https://orcid.org/0009-0000-3107-1117)
+
+</div>
+
+## 🔬 Research & Development
+
+- Interactive scientific encyclopedias
+- Semiconductor visualization & simulation
+- Embedded systems and Rust firmware
+- Photography and digital imaging
+- AI-assisted software engineering
+
+## 🛠 Technology Stack
+
+![Skills](https://skillicons.dev/icons?i=html,css,js,py,rust,wasm,git,github,githubactions,docker,linux,apple&theme=dark)
+
+## 📊 GitHub Activity
+
+![Streak](https://streak-stats.demolab.com/?user=nguyenvanquoctrung&theme=github-dark)
+
+## 🎯 Development Philosophy
+
+Offline-first · Scientific accuracy · Version control
+
+Reproducible builds · Maintainable architecture
