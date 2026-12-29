@@ -1,0 +1,14 @@
+# Jeremie Nguyen
+
+> Science, Technology, Photography. Personal public GitHub profile.
+
+## Public links
+- GitHub: https://github.com/nguyenvanquoctrung
+- Public repositories: https://github.com/nguyenvanquoctrung?tab=repositories
+- Blog: https://jeremienguyen.blogspot.com
+- ORCID: https://orcid.org/0009-0000-3107-1117
+
+## Topics
+Scientific education, semiconductor visualization, embedded systems, digital imaging, AI-assisted software engineering.
+
+Only publicly accessible material is catalogued here. This file does not grant access to private projects.
