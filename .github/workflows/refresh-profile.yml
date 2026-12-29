@@ -10,6 +10,10 @@ name: Refresh public profile
       - '.github/workflows/refresh-profile.yml'
       - 'scripts/refresh_radar.py'
       - 'tests/test_radar.py'
+      - 'scripts/build_portfolio.py'
+      - 'portfolio/catalog.json'
+      - 'portfolio/template.html'
+      - 'tests/test_portfolio.py'
 
 permissions: {}
 
@@ -76,11 +80,15 @@ jobs:
                       raise ValueError('Unexpected SVG event handler')
               (Path('assets') / name).write_bytes(path.read_bytes())
           PY
+      - name: Build offline portfolio
+        run: |
+          python3 scripts/build_portfolio.py
+          python3 scripts/build_portfolio.py --check
       - name: Commit changed public assets only
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md assets/snake-dark.svg assets/snake-light.svg assets/public-metrics.svg
+          git add README.md assets/snake-dark.svg assets/snake-light.svg assets/public-metrics.svg portfolio/public-activity.json docs/index.html
           if git diff --cached --quiet; then
             echo "No profile changes"
           else

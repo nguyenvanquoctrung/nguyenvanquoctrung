@@ -69,6 +69,19 @@ def metric_svg(repos):
             + content + '</g></svg>\n')
 
 
+def public_activity(repos):
+    rows = sorted(unique_public(repos),
+                  key=lambda r: (r.get("pushed_at") or "", r["name"]), reverse=True)[:4]
+    result=[]
+    for r in rows:
+        try:
+            date = dt.datetime.fromisoformat(r["pushed_at"].replace("Z", "+00:00")).date().isoformat()
+        except (KeyError, TypeError, ValueError, AttributeError):
+            date="Not available"
+        result.append({"name":r["name"],"date":date,"url":f"https://github.com/{OWNER}/{r['name']}"})
+    return result
+
+
 def radar(repos):
     rows = sorted(unique_public(repos),
                   key=lambda r: (r.get("pushed_at") or "", r["name"]), reverse=True)[:4]
@@ -122,5 +135,7 @@ if __name__ == "__main__":
     updated = replace_block(current, radar(repos))
     svg_path = ROOT / "assets" / "public-metrics.svg"
     svg_path.write_text(metric_svg(repos), encoding="utf-8")
+    activity_path=ROOT / "portfolio" / "public-activity.json"
+    activity_path.write_text(json.dumps(public_activity(repos),ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     if updated != current:
         path.write_text(updated, encoding="utf-8")

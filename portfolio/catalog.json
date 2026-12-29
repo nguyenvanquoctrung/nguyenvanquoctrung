@@ -1,0 +1,237 @@
+{
+  "name": "Jeremie Nguyen",
+  "handle": "@nguyenvanquoctrung",
+  "tagline": "Just an Ordinary Man",
+  "bio": {
+    "vi": "Nhiếp ảnh gia, người yêu khoa học và phát triển công cụ kỹ thuật.",
+    "en": "Photographer, science enthusiast and technical tool builder."
+  },
+  "hero": {
+    "vi": [
+      "Tạo hệ thống có ích,",
+      "bền và rõ."
+    ],
+    "en": [
+      "Build useful systems.",
+      "Make them last."
+    ]
+  },
+  "lead": {
+    "vi": "Từ mô phỏng khoa học đến vi mạch, firmware và nhiếp ảnh, mình ưu tiên những công cụ trực quan, hoạt động offline và dễ tiếp quản.",
+    "en": "From scientific simulations to silicon, firmware and photography, I focus on visual, offline-first tools that are easy to understand and maintain."
+  },
+  "projects": [
+    {
+      "id": "math",
+      "visibility": "private",
+      "state": "development",
+      "category": {
+        "vi": "GIÁO DỤC KHOA HỌC",
+        "en": "SCIENTIFIC EDUCATION"
+      },
+      "name": {
+        "vi": "Bách khoa Toán học 3.7.0",
+        "en": "Mathematics Encyclopedia 3.7.0"
+      },
+      "description": {
+        "vi": "Mô hình toán học tương tác, hình học không gian 3D, dòng thời gian lịch sử và tra cứu ngoại tuyến.",
+        "en": "Interactive mathematical models, 3D geometry, historical timelines and offline-first learning."
+      },
+      "tags": [
+        "HTML5",
+        "JavaScript",
+        "3D",
+        "Offline"
+      ]
+    },
+    {
+      "id": "visual",
+      "visibility": "private",
+      "state": "development",
+      "category": {
+        "vi": "KỸ THUẬT BÁN DẪN",
+        "en": "SEMICONDUCTOR SYSTEMS"
+      },
+      "name": {
+        "vi": "VisualChips",
+        "en": "VisualChips"
+      },
+      "description": {
+        "vi": "Trực quan hóa vi mạch, mô phỏng transistor và nghiên cứu kiến trúc vi xử lý.",
+        "en": "Chip visualization, transistor simulation and processor architecture exploration."
+      },
+      "tags": [
+        "WebGL",
+        "Simulation",
+        "Silicon"
+      ]
+    },
+    {
+      "id": "cdn",
+      "visibility": "public",
+      "state": "reference",
+      "category": {
+        "vi": "TRỰC QUAN HÓA",
+        "en": "VISUALIZATION"
+      },
+      "name": {
+        "vi": "visual-chip3d-cdn",
+        "en": "visual-chip3d-cdn"
+      },
+      "description": {
+        "vi": "Tài nguyên JavaScript, WebGL, trackball và dữ liệu nhị phân cho trực quan hóa vi mạch.",
+        "en": "JavaScript, WebGL, trackball and binary assets for chip visualization."
+      },
+      "tags": [
+        "JavaScript",
+        "WebGL"
+      ],
+      "url": "https://github.com/nguyenvanquoctrung/visual-chip3d-cdn"
+    },
+    {
+      "id": "wrt",
+      "visibility": "public",
+      "state": "reference",
+      "category": {
+        "vi": "HẠ TẦNG",
+        "en": "INFRASTRUCTURE"
+      },
+      "name": {
+        "vi": "Build-Wrt",
+        "en": "Build-Wrt"
+      },
+      "description": {
+        "vi": "Cấu hình dựng OpenWrt cho NanoPi R2S dựa trên mẫu Actions-OpenWrt.",
+        "en": "OpenWrt build configuration for NanoPi R2S, based on the Actions-OpenWrt template."
+      },
+      "tags": [
+        "Shell",
+        "OpenWrt"
+      ],
+      "url": "https://github.com/nguyenvanquoctrung/Build-Wrt"
+    },
+    {
+      "id": "uptime",
+      "visibility": "public",
+      "state": "reference",
+      "category": {
+        "vi": "HẠ TẦNG",
+        "en": "INFRASTRUCTURE"
+      },
+      "name": {
+        "vi": "UptimeFlare",
+        "en": "UptimeFlare"
+      },
+      "description": {
+        "vi": "Kho dựa trên upstream về giám sát uptime và trang trạng thái với Cloudflare Workers.",
+        "en": "An upstream-based Cloudflare Workers uptime monitoring and status-page repository."
+      },
+      "tags": [
+        "TypeScript",
+        "Cloudflare"
+      ],
+      "url": "https://github.com/nguyenvanquoctrung/UptimeFlare"
+    },
+    {
+      "id": "adblock",
+      "visibility": "public",
+      "state": "reference",
+      "category": {
+        "vi": "MẠNG",
+        "en": "NETWORKING"
+      },
+      "name": {
+        "vi": "Adblock",
+        "en": "Adblock"
+      },
+      "description": {
+        "vi": "Các tệp danh sách tên miền và tài liệu lọc tham khảo.",
+        "en": "Domain-list and filtering reference files."
+      },
+      "tags": [
+        "Networking",
+        "Domain lists"
+      ],
+      "url": "https://github.com/nguyenvanquoctrung/Adblock"
+    }
+  ],
+  "toolchain": [
+    {
+      "title": {
+        "vi": "Lập trình & Web",
+        "en": "Programming & Web"
+      },
+      "tags": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Python",
+        "Rust",
+        "Canvas",
+        "WebGL",
+        "WebAssembly"
+      ]
+    },
+    {
+      "title": {
+        "vi": "Hệ thống & Homelab",
+        "en": "Systems & Homelab"
+      },
+      "tags": [
+        "macOS",
+        "Linux",
+        "OpenWrt",
+        "Docker",
+        "NAS"
+      ]
+    },
+    {
+      "title": {
+        "vi": "Dữ liệu & Quy trình",
+        "en": "Data & Workflow"
+      },
+      "tags": [
+        "JSON",
+        "SQLite",
+        "Git",
+        "GitHub Actions",
+        "Testing"
+      ]
+    },
+    {
+      "title": {
+        "vi": "Sáng tạo hình ảnh",
+        "en": "Creative Workflow"
+      },
+      "tags": [
+        "Photography",
+        "Photoshop",
+        "Lightroom",
+        "Color workflows"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": {
+        "vi": "GitHub",
+        "en": "GitHub"
+      },
+      "url": "https://github.com/nguyenvanquoctrung"
+    },
+    {
+      "label": {
+        "vi": "Blog cá nhân",
+        "en": "Journal"
+      },
+      "url": "https://jeremienguyen.blogspot.com"
+    },
+    {
+      "label": {
+        "vi": "ORCID",
+        "en": "ORCID"
+      },
+      "url": "https://orcid.org/0009-0000-3107-1117"
+    }
+  ]
+}
