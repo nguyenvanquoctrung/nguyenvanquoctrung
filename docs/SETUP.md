@@ -17,8 +17,12 @@ The scheduled workflow is active on main. New versions of the workflow should be
 
 ## Portfolio v3 web preview
 
-`docs/index.html` is generated, runs offline and supports Vietnamese/English, light/dark themes, project filters, keyboard-accessible panels and public activity. Update `portfolio/catalog.json` and `portfolio/template.html`, then run `python3 scripts/build_portfolio.py`. The refresh workflow rebuilds the HTML after public metrics and contribution images are updated. The two private project summaries are explicitly approved and contain no private repository links, code or detailed progress. Enable GitHub Pages on `main /docs` only after separate owner approval; until then download the HTML and open locally.
+`docs/index.html` is generated, runs offline and supports Vietnamese/English, light/dark themes, project filters, keyboard-accessible panels and public activity. Update `portfolio/catalog.json` and `portfolio/template.html`, then run `python3 scripts/build_portfolio.py`. The refresh workflow rebuilds the HTML after public metrics and contribution images are updated. The two private project summaries are explicitly approved and contain no private repository links, code or detailed progress. The owner approved publishing at https://nguyenvanquoctrung.github.io/nguyenvanquoctrung/ and the automatic sync. Pages uses Source: GitHub Actions, with a main-only deploy job following a successful refresh. Each run publishes only the verified HTML file; no personal access token or private repository access is needed. The source file remains available for offline download.
 
 ## Offline browser smoke test
 
 Run `python3 tests/browser_preview.py` with Playwright Chromium installed, or set `CHROMIUM_EXECUTABLE` to a local Chromium executable. Desktop 1366×960 and mobile 390×844 cover project filtering, language/theme toggles, keyboard tab navigation and offline assets. Safari/iPhone real hardware is not verified.
+
+## Pages synchronization
+
+The same Monday refresh run builds, verifies and commits the public profile assets, stages only `docs/index.html` in `pages-dist/`, and deploys the resulting Pages artifact via the official pinned actions. The deployment job has no repository contents write permission. If deployment fails, the last successful live website remains in place; inspect the failed run before retrying. Branch-based Pages deployment does not run automatically for commits made by a workflow token.
