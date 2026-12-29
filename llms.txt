@@ -3,6 +3,7 @@
 > Science, Technology, Photography. Personal public GitHub profile.
 
 ## Public links
+- Live portfolio: https://nguyenvanquoctrung.github.io/nguyenvanquoctrung/
 - GitHub: https://github.com/nguyenvanquoctrung
 - Public repositories: https://github.com/nguyenvanquoctrung?tab=repositories
 - Blog: https://jeremienguyen.blogspot.com

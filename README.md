@@ -1,11 +1,12 @@
 <div align="center">
   <img src="./assets/terminal-hero.svg" alt="Jeremie Nguyen: science, technology and photography" width="100%">
   <p><em>Just an Ordinary Man</em></p>
+  <a href="https://nguyenvanquoctrung.github.io/nguyenvanquoctrung/"><img src="https://img.shields.io/badge/Portfolio-Live_Website-087F8C?style=flat-square&logo=githubpages" alt="Open live interactive portfolio"></a>
   <a href="https://jeremienguyen.blogspot.com"><img src="https://img.shields.io/badge/Journal-Blog-CC7A36?style=flat-square" alt="Personal blog"></a>
   <a href="https://orcid.org/0009-0000-3107-1117"><img src="https://img.shields.io/badge/ORCID-Research-669B35?style=flat-square&logo=orcid" alt="ORCID"></a>
   <a href="https://github.com/nguyenvanquoctrung?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Repositories-334155?style=flat-square&logo=github" alt="Public repositories"></a>
   <a href="https://github.com/nguyenvanquoctrung/nguyenvanquoctrung/actions/workflows/refresh-profile.yml"><img src="https://github.com/nguyenvanquoctrung/nguyenvanquoctrung/actions/workflows/refresh-profile.yml/badge.svg?branch=main" alt="Profile refresh workflow status"></a>
-  <p><a href="#01--about--research">About</a> · <a href="#current-focus">Current focus</a> · <a href="#02--selected-public-work">Selected work</a> · <a href="#03--public-project-radar">Project radar</a> · <a href="#04--technology-stack">Stack</a> · <a href="#05--contribution-activity">Activity</a></p>
+  <p><a href="https://nguyenvanquoctrung.github.io/nguyenvanquoctrung/"><b>Open Portfolio →</b></a> · <a href="#01--about--research">About</a> · <a href="#current-focus">Current focus</a> · <a href="#02--selected-public-work">Selected work</a> · <a href="#03--public-project-radar">Project radar</a> · <a href="#04--technology-stack">Stack</a> · <a href="#05--contribution-activity">Activity</a></p>
 </div>
 
 ## 01 / About & Research
@@ -110,5 +111,5 @@ Public source and archives are shown here; repositories that are not ready for p
 
 <div align="center">
   <sub>JEREMIE NGUYEN / SCIENCE · TECHNOLOGY · PHOTOGRAPHY</sub><br>
-  <sub><a href="./docs/index.html">Portfolio HTML (download to view)</a> · <a href="./llms.txt">Public AI-readable overview</a> · <a href="./docs/SETUP.md">Profile maintenance</a></sub>
+  <sub><a href="https://nguyenvanquoctrung.github.io/nguyenvanquoctrung/">Live portfolio</a> · <a href="./docs/index.html">Offline HTML (download to view)</a> · <a href="./llms.txt">Public AI-readable overview</a> · <a href="./docs/SETUP.md">Profile maintenance</a></sub>
 </div>
