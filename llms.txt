@@ -14,6 +14,12 @@
 - https://github.com/nguyenvanquoctrung/Adblock — domain-list references
 - https://github.com/nguyenvanquoctrung/UptimeFlare — upstream-based monitoring and status page
 
+## Owner-approved private project summaries
+- Mathematics Encyclopedia — interactive mathematical models, 3D geometry, historical timelines and offline-first learning.
+- VisualChips — chip visualization, transistor simulation and processor architecture exploration.
+
+These are public descriptions only; no project repository links or private data are provided.
+
 ## Topics
 Scientific education, semiconductor visualization, embedded systems, digital imaging, AI-assisted software engineering.
 

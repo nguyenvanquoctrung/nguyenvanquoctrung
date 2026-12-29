@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 310" role="img" aria-labelledby="t d">
+<title id="t">Jeremie Nguyen — Creative and Research Lab</title><desc id="d">Terminal-inspired identity with the words: Build useful systems. Make them last.</desc>
+<defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#30475a" stroke-width=".7" opacity=".5"/></pattern><linearGradient id="g" x2="1" y2="1"><stop stop-color="#152432"/><stop offset="1" stop-color="#08141d"/></linearGradient></defs>
+<rect x="1" y="1" width="998" height="308" rx="16" fill="url(#g)" stroke="#395065" stroke-width="2"/><rect x="2" y="2" width="996" height="306" rx="14" fill="url(#grid)"/>
+<path d="M25 58H975M25 261H975" stroke="#395065" fill="none"/>
+<circle cx="38" cy="30" r="5" fill="#e77b78"/><circle cx="55" cy="30" r="5" fill="#e6b16a"/><circle cx="72" cy="30" r="5" fill="#70d6ae"/>
+<g font-family="monospace" fill="#a8bfcb" font-size="13"><text x="93" y="35">~/JEREMIE/PROFILE</text><text x="970" y="35" text-anchor="end">SCIENCE / ENGINEERING / CREATIVE LAB</text></g>
+<g transform="translate(780 143)" fill="none" stroke="#58c5e2" stroke-width="1.5" opacity=".8"><circle r="73"/><circle r="53"/><circle r="35" stroke="#e6b16a"/><path d="M-73 0H73M0-73V73M-52-52L52 52M52-52L-52 52"/><path d="M-95 0h-35l-14-14h-39M95 0h35l14 14h43" stroke="#e6b16a"/><rect x="-21" y="-21" width="42" height="42" rx="5" transform="rotate(45)" stroke="#e6b16a"/></g>
+<text x="39" y="94" font-family="monospace" font-size="16" fill="#58c5e2">visitor@profile:~$ whoami</text>
+<text x="39" y="148" font-family="Arial,sans-serif" font-size="48" font-weight="700" fill="#f1f5f9">JEREMIE NGUYEN</text>
+<text x="40" y="188" font-family="Arial,sans-serif" font-size="26" fill="#77c9de" font-weight="700">Build useful systems. Make them last.</text>
+<text x="41" y="221" font-family="Arial,sans-serif" font-size="20" fill="#b8cbd8">Science · Technology · Photography</text>
+<text x="40" y="289" font-family="monospace" font-size="12" fill="#adc3d2">OFFLINE-FIRST / SCIENTIFIC ACCURACY / MAINTAINABLE</text>
+<text x="970" y="289" text-anchor="end" font-family="monospace" font-size="12" fill="#e6b16a">JUST AN ORDINARY MAN</text></svg>

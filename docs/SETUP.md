@@ -14,3 +14,11 @@ This public profile does not change the visibility or contents of any other repo
 python3 -m unittest discover -s tests -v
 ```
 The scheduled workflow is active on main. New versions of the workflow should be reviewed before merging. Public portfolio updates should not disclose project details from other repositories.
+
+## Portfolio v3 web preview
+
+`docs/index.html` is generated, runs offline and supports Vietnamese/English, light/dark themes, project filters, keyboard-accessible panels and public activity. Update `portfolio/catalog.json` and `portfolio/template.html`, then run `python3 scripts/build_portfolio.py`. The refresh workflow rebuilds the HTML after public metrics and contribution images are updated. The two private project summaries are explicitly approved and contain no private repository links, code or detailed progress. Enable GitHub Pages on `main /docs` only after separate owner approval; until then download the HTML and open locally.
+
+## Offline browser smoke test
+
+Run `python3 tests/browser_preview.py` with Playwright Chromium installed, or set `CHROMIUM_EXECUTABLE` to a local Chromium executable. Desktop 1366×960 and mobile 390×844 cover project filtering, language/theme toggles, keyboard tab navigation and offline assets. Safari/iPhone real hardware is not verified.

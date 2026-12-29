@@ -8,3 +8,10 @@ This is a PUBLIC GitHub Profile repository, not a project archive.
 - Keep generated contributions and radar on their weekly GitHub Actions workflow; do not use a personal access token.
 - Keep SVGs accessible and tested, including light and dark fallbacks.
 - Run `python3 -m unittest discover -s tests -v` before opening a PR. Owner approval is required for changes to the public profile, workflow permissions, and the default branch. The approved refresh workflow may update only its generated contribution SVGs, public metrics SVG and radar block.
+
+## Portfolio v3
+
+- Only the owner-approved private project summaries in `portfolio/catalog.json` may appear publicly: Bách khoa Toán học and VisualChips. Do not add private URLs, commit counts, detailed project state, or additional private project names without approval.
+- Edit the curated catalog/template, never the generated `docs/index.html` by hand. `python3 scripts/build_portfolio.py` produces the offline page and updates only the README focus block.
+- The public refresh workflow may regenerate the allowlisted public radar, public metrics, public activity snapshot, contribution assets and offline page. Never grant a token access to other repositories.
+- Publishing or enabling GitHub Pages is a separate owner-approved action. Test the offline page in desktop and mobile browsers before release.
